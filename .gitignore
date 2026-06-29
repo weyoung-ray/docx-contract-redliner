@@ -1,0 +1,38 @@
+# Contract work products and confidential inputs
+*.doc
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.html
+*.htm
+
+# Scratch workspaces
+_tmp/
+_work/
+tmp/
+work/
+
+# Word/Office temporary files
+~$*
+*.tmp
+*.bak
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Logs and local environment
+*.log
+.env
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

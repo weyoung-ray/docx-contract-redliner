@@ -1,0 +1,4 @@
+interface:
+  display_name: "DOCX Contract Redliner"
+  short_description: "Create clean and redline DOCX legal contracts with bilingual QA."
+  default_prompt: "Use $docx-contract-redliner to produce clean and redline DOCX versions of this bilingual contract."
